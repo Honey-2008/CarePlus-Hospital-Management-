@@ -1,0 +1,115 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="CarePlus Online Hospital Management System - frontend demo">
+  <title>CarePlus | Online Hospital Management System</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="site-header" id="home">
+    <nav class="navbar container">
+      <a class="brand" href="#home"><span class="brand-icon">✚</span> CarePlus</a>
+      <button class="menu-toggle" id="menuToggle" aria-label="Toggle navigation" aria-expanded="false">☰</button>
+      <div class="nav-links" id="navLinks">
+        <a href="#home">Home</a>
+        <a href="#modules">Modules</a>
+        <a href="#about">About</a>
+        <a href="#contact">Contact</a>
+      </div>
+    </nav>
+  </header>
+
+  <main>
+    <section class="hero">
+      <div class="container hero-content">
+        <div class="hero-copy">
+          <span class="eyebrow">ONLINE HOSPITAL MANAGEMENT SYSTEM</span>
+          <h1>Your Health,<br><span>Our Priority.</span></h1>
+          <p>A simple digital platform to organize hospital services, appointments, blood-bank information and medical terminology.</p>
+          <a class="btn btn-primary" href="#modules">Explore Our Modules <span aria-hidden="true">→</span></a>
+        </div>
+        <div class="hero-art" role="img" aria-label="Illustration of healthcare services">
+          <div class="art-cross">✚</div>
+          <div class="art-card card-one">🩺 <strong>Care</strong><small>Patient support</small></div>
+          <div class="art-card card-two">📅 <strong>Appointments</strong><small>Easy scheduling</small></div>
+          <div class="art-card card-three">🩸 <strong>Blood Bank</strong><small>Stock information</small></div>
+          <div class="art-circle"></div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section container" id="modules">
+      <div class="section-heading">
+        <span class="eyebrow">OUR SERVICES</span>
+        <h2>Hospital Management Modules</h2>
+        <p>All six modules are available from this single homepage.</p>
+      </div>
+      <div class="module-grid">
+        <article class="module-card">
+          <div class="module-icon blue">👤</div><h3>Patient Management</h3>
+          <p>Register patients, maintain profile information and view appointment details.</p>
+          <button class="text-btn open-module" data-module="patient">Explore module →</button>
+        </article>
+        <article class="module-card">
+          <div class="module-icon green">🩺</div><h3>Doctor Management</h3>
+          <p>Display doctor details, specializations and availability information.</p>
+          <button class="text-btn open-module" data-module="doctor">Explore module →</button>
+        </article>
+        <article class="module-card">
+          <div class="module-icon purple">🛡️</div><h3>Admin Management</h3>
+          <p>Provide an admin area to manage doctors, patients and hospital records.</p>
+          <button class="text-btn open-module" data-module="admin">Explore module →</button>
+        </article>
+        <article class="module-card">
+          <div class="module-icon orange">📅</div><h3>Appointment Booking</h3>
+          <p>Submit an appointment request by selecting a doctor and preferred date.</p>
+          <button class="text-btn open-module" data-module="appointment">Explore module →</button>
+        </article>
+        <article class="module-card">
+          <div class="module-icon red">🩸</div><h3>Blood Bank Management</h3>
+          <p>View sample blood-stock information and submit a blood request enquiry.</p>
+          <button class="text-btn open-module" data-module="blood">Explore module →</button>
+        </article>
+        <article class="module-card">
+          <div class="module-icon teal">📄</div><h3>Medical Report Terminology Explainer</h3>
+          <p>Look up common medical words and read simple educational explanations.</p>
+          <button class="text-btn open-module" data-module="medical">Explore module →</button>
+        </article>
+      </div>
+    </section>
+
+    <section class="module-workspace" id="workspace" hidden>
+      <div class="container workspace-inner">
+        <div class="workspace-top">
+          <div><span class="eyebrow">MODULE PREVIEW</span><h2 id="workspaceTitle">Module</h2></div>
+          <button class="close-btn" id="closeWorkspace" aria-label="Close module">✕</button>
+        </div>
+        <p class="notice">This is a frontend demonstration. Submitted information is shown on this page only; it is not sent to a hospital or stored in a secure database.</p>
+        <div id="moduleContent"></div>
+        <div id="moduleMessage" class="message" role="status" aria-live="polite"></div>
+      </div>
+    </section>
+
+    <section class="section about-section" id="about">
+      <div class="container about-layout">
+        <div><span class="eyebrow">ABOUT CAREPLUS</span><h2>Making hospital services easier to organize.</h2></div>
+        <div><p>CarePlus is a student project concept for an Online Hospital Management System. It brings patient, doctor, admin, appointment, blood-bank and medical terminology features together in one easy-to-navigate interface.</p><p>The current version demonstrates the frontend. A backend and database are required for real accounts, secure records and live hospital operations.</p></div>
+      </div>
+    </section>
+
+    <section class="section container contact-section" id="contact">
+      <div class="section-heading"><span class="eyebrow">GET IN TOUCH</span><h2>Contact Us</h2><p>Demo contact information — replace it with your project team's approved details.</p></div>
+      <div class="contact-grid">
+        <div class="contact-card"><span>✉</span><strong>Email</strong><p>careplus@example.com</p></div>
+        <div class="contact-card"><span>☎</span><strong>Phone</strong><p>+91 00000 00000</p></div>
+        <div class="contact-card"><span>⌖</span><strong>Address</strong><p>Your Hospital Address, India</p></div>
+      </div>
+    </section>
+  </main>
+
+  <footer><div class="container footer-inner"><a class="brand" href="#home"><span class="brand-icon">✚</span> CarePlus</a><p>© <span id="year"></span> CarePlus. Student project demonstration.</p></div></footer>
+  <script src="script.js"></script>
+</body>
+</html>
